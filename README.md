@@ -14,7 +14,7 @@ A Python CLI tool that hashes a local file with SHA-256 and queries the VirusTot
 ```bash
 py -m pip install requests
 ```
-Set your free VirusTotal API key in PowerShell:
+2. Set your free VirusTotal API key in PowerShell:
 ```bash
 $env:VT_API_KEY = "YOUR_API_KEY"
 ``` 
